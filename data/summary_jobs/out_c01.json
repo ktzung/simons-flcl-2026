@@ -1,0 +1,12 @@
+{
+ "B15": "Trình bày tổng quan nghiên cứu tiên phong của Google về federated learning và các bài toán mở, gồm ba câu hỏi: giảm dữ liệu gửi lên server, ẩn danh hóa mà vẫn hữu ích, chứng minh quyền riêng tư.",
+ "H01": "Đề xuất phương pháp Ball-Proximal Point và các mở rộng phi Euclid, cùng optimizer Gluon dựa trên Linear Minimization Oracle và EF21-Muon cho huấn luyện phân tán hiệu quả về giao tiếp, kèm bảo đảm hội tụ lý thuyết.",
+ "H02": "Phân tích thách thức không đồng nhất về gradient và ngữ nghĩa, đề xuất optimizer Bi^2Clip tránh duy trì preconditioner, khung bất đồng bộ chịu được phần cứng khác biệt, và federation-over-text chia sẻ tóm tắt metacognitive của lập luận.",
+ "H03": "Phân tích đánh đổi thống kê và truyền thông trong federated reinforcement learning, xem xét lợi ích và trở ngại khi dữ liệu, nhiệm vụ không đồng nhất giữa các agent hợp tác không chia sẻ dữ liệu cục bộ.",
+ "H04": "Khảo sát vai trò của outer optimizer trong Local SGD với bảo đảm hội tụ mới: outer learning rate giúp cân bằng sai số tối ưu với nhiễu, bù cho việc chỉnh sai inner learning rate, và xét momentum, acceleration.",
+ "H05": "Trình bày góc nhìn thống nhất về tính không đồng nhất trong federated, continual và modular learning, cho thấy trôi lệch cục bộ, quên thảm khốc và ghép mô-đun dễ vỡ cùng phản ánh một căng thẳng cơ bản.",
+ "H06": "Xem xét decoupled training như DiLoCo cho mô hình lớn trên cụm phân tán độ trễ cao, ảnh hưởng tới optimization chuẩn qua phương pháp Nesterov lookahead, và việc chủ động đưa tính không đồng nhất vào huấn luyện.",
+ "H07": "Nghiên cứu việc khuếch đại quyền riêng tư nhờ tính ngẫu nhiên sẵn có trong huấn luyện AI, giảm phụ thuộc nhiễu ngoại sinh kiểu DP-SGD, và phân tích cơ chế lấy mẫu có cấu trúc, model partitioning, dropout, compression.",
+ "H08": "Trình bày ứng dụng federated learning và differential privacy vào huấn luyện mô hình ngôn ngữ nhỏ trên thiết bị, qua thuật toán BLT-DP-FTRL, kiến trúc SI-CIFG và dữ liệu tổng hợp từ LLM, cùng vấn đề cá nhân hóa.",
+ "H09": "Chỉ ra rò rỉ dữ liệu trong học phi tập trung, lý giải vì sao differential privacy chưa hợp với thiết lập peer-to-peer, đề xuất nới lỏng DP cho thấy phân tán cải thiện đánh đổi quyền riêng tư–tiện ích."
+}

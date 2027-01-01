@@ -1,0 +1,9 @@
+{
+ "A16": "Giới thiệu khung lý thuyết đánh giá mô hình sinh, vốn khó hơn học có giám sát do tính mở; thiết lập kết quả khả đánh giá đối với các độ đo thường dùng từ mẫu hữu hạn.",
+ "A17": "Phân tích bối cảnh các đối thủ cạnh tranh cùng tham gia hợp tác học máy, nơi cập nhật thiếu trung thực gây hại; đề xuất cơ chế peer prediction dựa trên thanh toán khuyến khích báo cáo trung thực.",
+ "A18": "Xét liệu dữ liệu tổng hợp được con người xác minh qua lượt thích và tương tác có giúp mô hình sinh tránh sụp đổ khi huấn luyện lại lặp; kiểm chứng bằng hồi quy tuyến tính, VAE và SmolLM2-135M.",
+ "A19": "Trình bày các bài toán khi nhiều tác nhân, gồm AI và con người, hợp tác nhờ năng lực và nguồn thông tin bổ trợ; tập trung vào tổng hợp quyết định và lựa chọn bàn giao, ủy quyền.",
+ "A21": "Đề xuất khung thiết kế thông tin cho nền tảng nắm rõ hơn quan hệ giữa các nhiệm vụ của tác nhân chiến lược; xây dựng hai họ cơ chế tín hiệu thuyết phục bảo đảm hợp tác hiệu quả.",
+ "A22": "Phân tích việc tương tác với các mô hình AI lệch chuẩn: khi tiện ích người dùng nằm trong bao lồi tiện ích các mô hình, cạnh tranh chiến lược cho kết quả sánh mô hình căn chỉnh hoàn hảo.",
+ "A23": "Tiếp cận lựa chọn xã hội xét căn chỉnh, đánh giá LLM với sở thích dị biệt; nêu độ méo căn chỉnh: Nash Learning from Human Feedback tối ưu, RLHF và DPO méo lớn; bàn bảng xếp hạng đa nguyên."
+}

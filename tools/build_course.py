@@ -13,6 +13,7 @@ from datetime import datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, "data", "schedule_raw.json")
+SUMMARIES = os.path.join(ROOT, "data", "summaries_vi.json")
 OUT_JSON = os.path.join(ROOT, "data", "course.json")
 OUT_HTML = os.path.join(ROOT, "index.html")
 VIDEOS = os.path.join(ROOT, "videos")
@@ -154,6 +155,9 @@ def clean_html_abstract(a):
 
 def build():
     raw = json.load(open(RAW, encoding="utf-8"))
+    summaries = {}
+    if os.path.exists(SUMMARIES):
+        summaries = json.load(open(SUMMARIES, encoding="utf-8"))
     modules = []
     total_sessions = total_video = total_unavailable = total_novideo = 0
     total_dur = 0
@@ -202,10 +206,10 @@ def build():
             yt_title = (r.get("yt_title") or "").strip()
             page_title = (r.get("page_title") or "").strip()
             generic = title.lower().startswith("talk by")
-            if generic and yt_title and not yt_title.lower().startswith("talk by"):
+            if generic and yt_title:
                 title = yt_title
             elif title == "Richard M. Karp Distinguished Lecture" and page_title:
-                title = page_title
+                title = "Richard M. Karp Distinguished Lecture — " + page_title.split(" | ")[0].strip()
             elif (talk_count.get(r["talk"], 0) > 1 and yt_title and yt_title != title
                   and yt_title.startswith(title.split(",")[0][:40])):
                 title = yt_title
@@ -249,6 +253,7 @@ def build():
                 "status": status,
                 "fail_reason": r.get("fail_reason") if status == "unavailable" else None,
                 "file": rel if status == "ok" else None,
+                "summary_vi": summaries.get(code, ""),
             }
             sessions.append(sess)
 
@@ -281,20 +286,15 @@ def build():
         "program_url": "https://simons.berkeley.edu/programs/federated-collaborative-learning",
         "program_window": "12/01/2026 – 08/05/2026",
         "overview_vi": (
-            "Chương trình Federated and Collaborative Learning của Simons Institute for the Theory of Computing "
-            "(UC Berkeley) diễn ra từ 12/01 đến 08/05/2026. Chuỗi khóa học này gom toàn bộ hoạt động học thuật "
-            "của chương trình thành 4 chặng nối tiếp: một Boot Camp nền tảng (5 ngày tutorial) và ba workshop "
-            "chuyên đề kéo dài 5 ngày mỗi đợt. Mỗi phiên là một bài giảng có video kèm tóm tắt do diễn giả gửi; "
-            "thứ tự phiên giữ nguyên theo lịch gốc (ngày, giờ), trong mỗi chặng đánh số lại từ 01. Trang không "
-            "lưu sẵn tệp video: mỗi phiên dẫn thẳng tới video gốc trên YouTube, kèm nút tải thủ công nếu cần "
-            "bản xem ngoại tuyến."
+            "Chương trình Federated and Collaborative Learning của Simons Institute (UC Berkeley) diễn ra từ "
+            "12/01 đến 08/05/2026, gồm một Boot Camp nền tảng và ba workshop chuyên đề. Trang gom toàn bộ 106 phiên "
+            "thành chuỗi 4 chặng theo lịch gốc; mỗi phiên có tóm tắt tiếng Việt ngắn về nội dung, liên kết nguyên bản "
+            "tới video trên YouTube và không lưu sẵn tệp video."
         ),
         "how_to_use_vi": (
-            "Học tuần tự theo chặng. Trong mỗi chặng, xem phiên theo đúng thứ tự số (trùng thứ tự thời gian của "
-            "chương trình gốc). Mỗi phiên có tab tóm tắt (tiếng Anh, nguyên văn), thời lượng và nút Xem video gốc "
-            "mở video trên YouTube. Nút Tải video là tuỳ chọn thủ công: hộp thoại hiện lệnh tải (360p, 720p hoặc "
-            "1080p) để sao chép và chạy khi cần. Các phiên không có video (2 bài Karp Distinguished Lecture, "
-            "Estimathon, panel) được ghi rõ để không bỏ sót khỏi khung chương trình."
+            "Học tuần tự theo chặng, phiên theo đúng thứ tự thời gian của chương trình gốc. Xem video bằng nút Xem video gốc; "
+            "bản tóm tắt gốc tiếng Anh của diễn giả mở rộng khi cần. Nút Tải video là tuỳ chọn thủ công: hộp thoại hiện lệnh "
+            "tải (360p, 720p hoặc 1080p) để sao chép và chạy khi cần. Các phiên không có video được ghi rõ trong khung chương trình."
         ),
         "stats": {
             "modules": len(modules),

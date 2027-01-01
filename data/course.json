@@ -5,8 +5,8 @@
  "source_url": "https://simons.berkeley.edu/programs/federated-collaborative-learning/workshops",
  "program_url": "https://simons.berkeley.edu/programs/federated-collaborative-learning",
  "program_window": "12/01/2026 – 08/05/2026",
- "overview_vi": "Chương trình Federated and Collaborative Learning của Simons Institute for the Theory of Computing (UC Berkeley) diễn ra từ 12/01 đến 08/05/2026. Chuỗi khóa học này gom toàn bộ hoạt động học thuật của chương trình thành 4 chặng nối tiếp: một Boot Camp nền tảng (5 ngày tutorial) và ba workshop chuyên đề kéo dài 5 ngày mỗi đợt. Mỗi phiên là một bài giảng có video kèm tóm tắt do diễn giả gửi; thứ tự phiên giữ nguyên theo lịch gốc (ngày, giờ), trong mỗi chặng đánh số lại từ 01. Trang không lưu sẵn tệp video: mỗi phiên dẫn thẳng tới video gốc trên YouTube, kèm nút tải thủ công nếu cần bản xem ngoại tuyến.",
- "how_to_use_vi": "Học tuần tự theo chặng. Trong mỗi chặng, xem phiên theo đúng thứ tự số (trùng thứ tự thời gian của chương trình gốc). Mỗi phiên có tab tóm tắt (tiếng Anh, nguyên văn), thời lượng và nút Xem video gốc mở video trên YouTube. Nút Tải video là tuỳ chọn thủ công: hộp thoại hiện lệnh tải (360p, 720p hoặc 1080p) để sao chép và chạy khi cần. Các phiên không có video (2 bài Karp Distinguished Lecture, Estimathon, panel) được ghi rõ để không bỏ sót khỏi khung chương trình.",
+ "overview_vi": "Chương trình Federated and Collaborative Learning của Simons Institute (UC Berkeley) diễn ra từ 12/01 đến 08/05/2026, gồm một Boot Camp nền tảng và ba workshop chuyên đề. Trang gom toàn bộ 106 phiên thành chuỗi 4 chặng theo lịch gốc; mỗi phiên có tóm tắt tiếng Việt ngắn về nội dung, liên kết nguyên bản tới video trên YouTube và không lưu sẵn tệp video.",
+ "how_to_use_vi": "Học tuần tự theo chặng, phiên theo đúng thứ tự thời gian của chương trình gốc. Xem video bằng nút Xem video gốc; bản tóm tắt gốc tiếng Anh của diễn giả mở rộng khi cần. Nút Tải video là tuỳ chọn thủ công: hộp thoại hiện lệnh tải (360p, 720p hoặc 1080p) để sao chép và chạy khi cần. Các phiên không có video được ghi rõ trong khung chương trình.",
  "stats": {
   "modules": 4,
   "sessions": 106,
@@ -54,7 +54,8 @@
      "duration": 4095,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M0_Bootcamp/B01_nhieu-dien-gia_short-talks.mp4"
+     "file": "videos/M0_Bootcamp/B01_nhieu-dien-gia_short-talks.mp4",
+     "summary_vi": "Mở màn Boot Camp bằng năm báo cáo ngắn của Ziyue Xu (NVIDIA), Sean Augenstein (Google), Sewon Min (UC Berkeley), Kunal Talwar (Apple) và Patrick Foley (Flower) về học liên kết và học cộng tác."
     },
     {
      "code": "B02",
@@ -76,7 +77,8 @@
      "duration": null,
      "status": "unavailable",
      "fail_reason": "Private video",
-     "file": null
+     "file": null,
+     "summary_vi": "Toạ đàm về học liên kết trong kỷ nguyên mô hình nền: cơ hội, ràng buộc về dữ liệu và triển khai ở quy mô lớn. Video phiên này để riêng tư trên YouTube."
     },
     {
      "code": "B03",
@@ -98,7 +100,8 @@
      "duration": 4325,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M0_Bootcamp/B03_peter-richtarik_tutorial-federated-optimization-part-i.mp4"
+     "file": "videos/M0_Bootcamp/B03_peter-richtarik_tutorial-federated-optimization-part-i.mp4",
+     "summary_vi": "Phần I trong ba phần tutorial của Peter Richtárik (KAUST): bài toán tối ưu liên kết — huấn luyện phân tán trên dữ liệu phân mảnh — cùng các khái niệm và thuật toán nền tảng."
     },
     {
      "code": "B04",
@@ -120,7 +123,8 @@
      "duration": 4360,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M0_Bootcamp/B04_peter-richtarik_tutorial-federated-optimization-part-ii.mp4"
+     "file": "videos/M0_Bootcamp/B04_peter-richtarik_tutorial-federated-optimization-part-ii.mp4",
+     "summary_vi": "Phần II tutorial tối ưu liên kết của Peter Richtárik (KAUST): đi sâu vào các biến thể thuật toán và phân tích hội tụ của huấn luyện phân tán."
     },
     {
      "code": "B05",
@@ -142,7 +146,8 @@
      "duration": 3895,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M0_Bootcamp/B05_peter-richtarik_tutorial-federated-optimization-part-iii.mp4"
+     "file": "videos/M0_Bootcamp/B05_peter-richtarik_tutorial-federated-optimization-part-iii.mp4",
+     "summary_vi": "Phần III khép lại tutorial của Peter Richtárik (KAUST): các chủ đề tối ưu liên kết nâng cao và những hướng mở cho nghiên cứu sau Boot Camp."
     },
     {
      "code": "B06",
@@ -164,7 +169,8 @@
      "duration": 3620,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M0_Bootcamp/B06_keith-rush_fedopt-for-llms.mp4"
+     "file": "videos/M0_Bootcamp/B06_keith-rush_fedopt-for-llms.mp4",
+     "summary_vi": "Keith Rush (Google) trình bày FedOpt — hướng tối ưu liên kết cho mô hình ngôn ngữ lớn — và kinh nghiệm triển khai trong hệ thống thực tế của Google."
     },
     {
      "code": "B07",
@@ -186,7 +192,8 @@
      "duration": 4635,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M0_Bootcamp/B07_adam-smith_tutorial-privacy-part-i.mp4"
+     "file": "videos/M0_Bootcamp/B07_adam-smith_tutorial-privacy-part-i.mp4",
+     "summary_vi": "Phần I tutorial Privacy của Adam Smith (Boston University) và Lydia Zakynthinou (JHU): nền tảng differential privacy, từ định nghĩa đến cơ chế và tham số bảo đảm riêng tư."
     },
     {
      "code": "B08",
@@ -208,7 +215,8 @@
      "duration": 4425,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M0_Bootcamp/B08_adam-smith_tutorial-privacy-part-ii.mp4"
+     "file": "videos/M0_Bootcamp/B08_adam-smith_tutorial-privacy-part-ii.mp4",
+     "summary_vi": "Phần II tutorial Privacy: các kỹ thuật và phân tích nâng cao hơn của differential privacy khi áp dụng cho bài toán học liên kết."
     },
     {
      "code": "B09",
@@ -230,7 +238,8 @@
      "duration": 4440,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M0_Bootcamp/B09_adam-smith_tutorial-privacy-part-iii.mp4"
+     "file": "videos/M0_Bootcamp/B09_adam-smith_tutorial-privacy-part-iii.mp4",
+     "summary_vi": "Phần III khép lại tutorial Privacy: tổng hợp các ý chính về differential privacy trong học liên kết và những điểm cần lưu ý khi triển khai."
     },
     {
      "code": "B10",
@@ -252,7 +261,8 @@
      "duration": 4090,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M0_Bootcamp/B10_adria-gascon_tutorial-security.mp4"
+     "file": "videos/M0_Bootcamp/B10_adria-gascon_tutorial-security.mp4",
+     "summary_vi": "Tutorial Security của Adria Gascon (Google): nguy cơ và công cụ bảo mật cho học liên kết, gồm tính toán bảo mật và bảo vệ dữ liệu giữa các bên tham gia."
     },
     {
      "code": "B11",
@@ -274,7 +284,8 @@
      "duration": 2700,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M0_Bootcamp/B11_han-shao_tutorial-incentives-for-collaborative.mp4"
+     "file": "videos/M0_Bootcamp/B11_han-shao_tutorial-incentives-for-collaborative.mp4",
+     "summary_vi": "Phần I tutorial của Han Shao (UMD) và Sai Praneeth Karimireddy (USC): vì sao học cộng tác và chia sẻ dữ liệu cần cơ chế khuyến khích các bên tham gia đúng."
     },
     {
      "code": "B12",
@@ -296,7 +307,8 @@
      "duration": 3620,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M0_Bootcamp/B12_han-shao_tutorial-incentives-for-collaborative.mp4"
+     "file": "videos/M0_Bootcamp/B12_han-shao_tutorial-incentives-for-collaborative.mp4",
+     "summary_vi": "Phần Ib tiếp nối trực tiếp phần I: các ví dụ và lập luận bổ sung về động cơ thúc đẩy chia sẻ dữ liệu trong học cộng tác."
     },
     {
      "code": "B13",
@@ -318,7 +330,8 @@
      "duration": 5221,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M0_Bootcamp/B13_han-shao_tutorial-incentives-for-collaborative.mp4"
+     "file": "videos/M0_Bootcamp/B13_han-shao_tutorial-incentives-for-collaborative.mp4",
+     "summary_vi": "Phần II tutorial Incentives: thiết kế cơ chế để các bên chia sẻ đóng góp và dữ liệu một cách trung thực, kể cả thị trường dữ liệu."
     },
     {
      "code": "B14",
@@ -340,7 +353,8 @@
      "duration": null,
      "status": "no_video",
      "fail_reason": null,
-     "file": null
+     "file": null,
+     "summary_vi": "Bài giảng Richard M. Karp Distinguished Lecture của Katrina Ligett (Hebrew University) về những đánh đổi khiến lợi ích chung từ chia sẻ dữ liệu cộng tác bị bỏ lỡ. Phiên không có video trên lịch."
     },
     {
      "code": "B15",
@@ -362,7 +376,8 @@
      "duration": 3674,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M0_Bootcamp/B15_dan-ramage_toward-provably-private-federated-learning.mp4"
+     "file": "videos/M0_Bootcamp/B15_dan-ramage_toward-provably-private-federated-learning.mp4",
+     "summary_vi": "Trình bày tổng quan nghiên cứu tiên phong của Google về federated learning và các bài toán mở, gồm ba câu hỏi: giảm dữ liệu gửi lên server, ẩn danh hóa mà vẫn hữu ích, chứng minh quyền riêng tư."
     },
     {
      "code": "B16",
@@ -373,7 +388,7 @@
      "date": "2026-01-30",
      "start": "10:45",
      "end": "11:15",
-     "title": "Talk by",
+     "title": "Talk by Micah Sheller (Flower/ML Commons)",
      "speaker": "Micah Sheller",
      "affiliation": "Flower/ML Commons",
      "talk_url": "https://simons.berkeley.edu/talks/micah-sheller-flowerml-commons-2026-01-30",
@@ -384,7 +399,8 @@
      "duration": 1635,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M0_Bootcamp/B16_micah-sheller_talk-by.mp4"
+     "file": "videos/M0_Bootcamp/B16_micah-sheller_talk-by-micah-sheller-flower-ml-commons.mp4",
+     "summary_vi": "Báo cáo của Micah Sheller (Flower/ML Commons) trong ngày kết Boot Camp; lịch gốc và YouTube không công bố tiêu đề chủ đề hay tóm tắt riêng."
     },
     {
      "code": "B17",
@@ -395,7 +411,7 @@
      "date": "2026-01-30",
      "start": "11:15",
      "end": "11:45",
-     "title": "Talk by",
+     "title": "Talk by Adria Gascon (Google)",
      "speaker": "Adria Gascon",
      "affiliation": "Google",
      "talk_url": "https://simons.berkeley.edu/talks/adria-gascon-google-2026-01-30",
@@ -406,7 +422,8 @@
      "duration": 2070,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M0_Bootcamp/B17_adria-gascon_talk-by.mp4"
+     "file": "videos/M0_Bootcamp/B17_adria-gascon_talk-by-adria-gascon-google.mp4",
+     "summary_vi": "Báo cáo của Adria Gascon (Google) trong ngày kết Boot Camp; lịch gốc và YouTube không công bố tiêu đề chủ đề hay tóm tắt riêng."
     },
     {
      "code": "B18",
@@ -417,7 +434,7 @@
      "date": "2026-01-30",
      "start": "11:45",
      "end": "12:00",
-     "title": "Talk by",
+     "title": "Talk by Chhavi Yadav (CMU)",
      "speaker": "Chhavi Yadav",
      "affiliation": "CMU",
      "talk_url": "https://simons.berkeley.edu/talks/chhavi-yadav-cmu-2026-01-30",
@@ -428,7 +445,8 @@
      "duration": 1035,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M0_Bootcamp/B18_chhavi-yadav_talk-by.mp4"
+     "file": "videos/M0_Bootcamp/B18_chhavi-yadav_talk-by-chhavi-yadav-cmu.mp4",
+     "summary_vi": "Báo cáo của Chhavi Yadav (CMU) trong ngày kết Boot Camp; lịch gốc và YouTube không công bố tiêu đề chủ đề hay tóm tắt riêng."
     },
     {
      "code": "B19",
@@ -439,7 +457,7 @@
      "date": "2026-01-30",
      "start": "13:30",
      "end": "14:00",
-     "title": "Talk by",
+     "title": "Talk by Kamalika Chaudhuri (Meta)",
      "speaker": "Kamalika Chaudhuri",
      "affiliation": "Meta",
      "talk_url": "https://simons.berkeley.edu/talks/kamalika-chaudhuri-meta-2026-01-30-0",
@@ -450,7 +468,8 @@
      "duration": 2180,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M0_Bootcamp/B19_kamalika-chaudhuri_talk-by.mp4"
+     "file": "videos/M0_Bootcamp/B19_kamalika-chaudhuri_talk-by-kamalika-chaudhuri-meta.mp4",
+     "summary_vi": "Báo cáo của Kamalika Chaudhuri (Meta) trong ngày kết Boot Camp; lịch gốc và YouTube không công bố tiêu đề chủ đề hay tóm tắt riêng."
     },
     {
      "code": "B20",
@@ -461,7 +480,7 @@
      "date": "2026-01-30",
      "start": "14:00",
      "end": "14:30",
-     "title": "Talk by",
+     "title": "Talk by Om Thakkar (OpenAI)",
      "speaker": "Om Thakkar",
      "affiliation": "OpenAI",
      "talk_url": "https://simons.berkeley.edu/talks/om-thakkar-openai-2026-01-30",
@@ -472,7 +491,8 @@
      "duration": 2590,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M0_Bootcamp/B20_om-thakkar_talk-by.mp4"
+     "file": "videos/M0_Bootcamp/B20_om-thakkar_talk-by-om-thakkar-openai.mp4",
+     "summary_vi": "Báo cáo của Om Thakkar (OpenAI) trong ngày kết Boot Camp; lịch gốc và YouTube không công bố tiêu đề chủ đề hay tóm tắt riêng."
     },
     {
      "code": "B21",
@@ -494,7 +514,8 @@
      "duration": null,
      "status": "no_video",
      "fail_reason": null,
-     "file": null
+     "file": null,
+     "summary_vi": "Toạ đàm về chính sách, quyền riêng tư và an ninh cho học cộng tác: ràng buộc pháp lý, quản trị dữ liệu và xung đột lợi ích. Phiên không có video trên lịch."
     }
    ],
    "day_count": 5,
@@ -569,7 +590,8 @@
      "duration": 3145,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M1_Heterogeneous_Sources/H01_peter-richtarik_from-the-ball-proximal-broximal-point-method.mp4"
+     "file": "videos/M1_Heterogeneous_Sources/H01_peter-richtarik_from-the-ball-proximal-broximal-point-method.mp4",
+     "summary_vi": "Đề xuất phương pháp Ball-Proximal Point và các mở rộng phi Euclid, cùng optimizer Gluon dựa trên Linear Minimization Oracle và EF21-Muon cho huấn luyện phân tán hiệu quả về giao tiếp, kèm bảo đảm hội tụ lý thuyết."
     },
     {
      "code": "H02",
@@ -591,7 +613,8 @@
      "duration": 2710,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M1_Heterogeneous_Sources/H02_tian-li_scale-learning-and-reasoning-across.mp4"
+     "file": "videos/M1_Heterogeneous_Sources/H02_tian-li_scale-learning-and-reasoning-across.mp4",
+     "summary_vi": "Phân tích thách thức không đồng nhất về gradient và ngữ nghĩa, đề xuất optimizer Bi^2Clip tránh duy trì preconditioner, khung bất đồng bộ chịu được phần cứng khác biệt, và federation-over-text chia sẻ tóm tắt metacognitive của lập luận."
     },
     {
      "code": "H03",
@@ -613,7 +636,8 @@
      "duration": 2495,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M1_Heterogeneous_Sources/H03_yuejie-chi_federated-reinforcement-learning-statistical.mp4"
+     "file": "videos/M1_Heterogeneous_Sources/H03_yuejie-chi_federated-reinforcement-learning-statistical.mp4",
+     "summary_vi": "Phân tích đánh đổi thống kê và truyền thông trong federated reinforcement learning, xem xét lợi ích và trở ngại khi dữ liệu, nhiệm vụ không đồng nhất giữa các agent hợp tác không chia sẻ dữ liệu cục bộ."
     },
     {
      "code": "H04",
@@ -635,7 +659,8 @@
      "duration": 1885,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M1_Heterogeneous_Sources/H04_ahmed-khaled_understanding-outer-optimizers-in-local-sgd.mp4"
+     "file": "videos/M1_Heterogeneous_Sources/H04_ahmed-khaled_understanding-outer-optimizers-in-local-sgd.mp4",
+     "summary_vi": "Khảo sát vai trò của outer optimizer trong Local SGD với bảo đảm hội tụ mới: outer learning rate giúp cân bằng sai số tối ưu với nhiễu, bù cho việc chỉnh sai inner learning rate, và xét momentum, acceleration."
     },
     {
      "code": "H05",
@@ -657,7 +682,8 @@
      "duration": 2125,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M1_Heterogeneous_Sources/H05_marco-ciccone_the-many-faces-of-heterogeneity-federated.mp4"
+     "file": "videos/M1_Heterogeneous_Sources/H05_marco-ciccone_the-many-faces-of-heterogeneity-federated.mp4",
+     "summary_vi": "Trình bày góc nhìn thống nhất về tính không đồng nhất trong federated, continual và modular learning, cho thấy trôi lệch cục bộ, quên thảm khốc và ghép mô-đun dễ vỡ cùng phản ánh một căng thẳng cơ bản."
     },
     {
      "code": "H06",
@@ -679,7 +705,8 @@
      "duration": 2675,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M1_Heterogeneous_Sources/H06_zachary-charles_symbiotic-relations-between-decoupled.mp4"
+     "file": "videos/M1_Heterogeneous_Sources/H06_zachary-charles_symbiotic-relations-between-decoupled.mp4",
+     "summary_vi": "Xem xét decoupled training như DiLoCo cho mô hình lớn trên cụm phân tán độ trễ cao, ảnh hưởng tới optimization chuẩn qua phương pháp Nesterov lookahead, và việc chủ động đưa tính không đồng nhất vào huấn luyện."
     },
     {
      "code": "H07",
@@ -701,7 +728,8 @@
      "duration": 3215,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M1_Heterogeneous_Sources/H07_ayfer-ozgur_privacy-amplification-from-structured.mp4"
+     "file": "videos/M1_Heterogeneous_Sources/H07_ayfer-ozgur_privacy-amplification-from-structured.mp4",
+     "summary_vi": "Nghiên cứu việc khuếch đại quyền riêng tư nhờ tính ngẫu nhiên sẵn có trong huấn luyện AI, giảm phụ thuộc nhiễu ngoại sinh kiểu DP-SGD, và phân tích cơ chế lấy mẫu có cấu trúc, model partitioning, dropout, compression."
     },
     {
      "code": "H08",
@@ -723,7 +751,8 @@
      "duration": 3290,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M1_Heterogeneous_Sources/H08_zheng-xu_federated-synthetic-personalized.mp4"
+     "file": "videos/M1_Heterogeneous_Sources/H08_zheng-xu_federated-synthetic-personalized.mp4",
+     "summary_vi": "Trình bày ứng dụng federated learning và differential privacy vào huấn luyện mô hình ngôn ngữ nhỏ trên thiết bị, qua thuật toán BLT-DP-FTRL, kiến trúc SI-CIFG và dữ liệu tổng hợp từ LLM, cùng vấn đề cá nhân hóa."
     },
     {
      "code": "H09",
@@ -745,7 +774,8 @@
      "duration": 1980,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M1_Heterogeneous_Sources/H09_edwige-cyffers_privacy-of-decentralized-machine-learning.mp4"
+     "file": "videos/M1_Heterogeneous_Sources/H09_edwige-cyffers_privacy-of-decentralized-machine-learning.mp4",
+     "summary_vi": "Chỉ ra rò rỉ dữ liệu trong học phi tập trung, lý giải vì sao differential privacy chưa hợp với thiết lập peer-to-peer, đề xuất nới lỏng DP cho thấy phân tán cải thiện đánh đổi quyền riêng tư–tiện ích."
     },
     {
      "code": "H10",
@@ -767,7 +797,8 @@
      "duration": 1565,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M1_Heterogeneous_Sources/H10_kevin-kuo_exact-unlearning-of-finetuning-data-via-model.mp4"
+     "file": "videos/M1_Heterogeneous_Sources/H10_kevin-kuo_exact-unlearning-of-finetuning-data-via-model.mp4",
+     "summary_vi": "Đề xuất SIFT-Masks, phương pháp exact unlearning dựa trên model merging, kết hợp mặt nạ cục bộ và ràng buộc theo vector dấu toàn cục, giúp cải thiện đáng kể độ chính xác và giảm mạnh chi phí tính toán."
     },
     {
      "code": "H11",
@@ -789,7 +820,8 @@
      "duration": 1670,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M1_Heterogeneous_Sources/H11_youssef-allouah_privacy-versus-robustness-in-federated.mp4"
+     "file": "videos/M1_Heterogeneous_Sources/H11_youssef-allouah_privacy-versus-robustness-in-federated.mp4",
+     "summary_vi": "Phân tích sự đánh đổi giữa privacy, robustness và utility trong học phân tán, cho thấy thuật toán chống đối thủ và đạt local differential privacy phải chịu sai số dư cố hữu; đề xuất shared randomness và personalization."
     },
     {
      "code": "H12",
@@ -800,7 +832,7 @@
      "date": "2026-02-24",
      "start": "15:30",
      "end": "16:30",
-     "title": "Responsibly Improving AI with Privacy-Sensitive Data: Principles, Theory, and Practice | Richard M. Karp Distinguished Lecture",
+     "title": "Richard M. Karp Distinguished Lecture — Responsibly Improving AI with Privacy-Sensitive Data: Principles, Theory, and Practice",
      "speaker": "Brendan McMahan",
      "affiliation": "Google",
      "talk_url": "https://simons.berkeley.edu/talks/brendan-mcmahan-google-2026-02-24",
@@ -811,7 +843,8 @@
      "duration": null,
      "status": "no_video",
      "fail_reason": null,
-     "file": null
+     "file": null,
+     "summary_vi": "Bài giảng Richard M. Karp Distinguished Lecture của Brendan McMahan (Google): cải thiện AI có trách nhiệm bằng dữ liệu riêng tư nhạy cảm — nguyên tắc, lý thuyết và thực hành. Phiên không có video trên lịch."
     },
     {
      "code": "H13",
@@ -833,7 +866,8 @@
      "duration": 3085,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M1_Heterogeneous_Sources/H13_sebastian-stich_exploiting-similarity-in-federated-learning.mp4"
+     "file": "videos/M1_Heterogeneous_Sources/H13_sebastian-stich_exploiting-similarity-in-federated-learning.mp4",
+     "summary_vi": "Giới thiệu phương pháp cập nhật cục bộ cho federated optimization cùng khung proximal point phân tán giúp điều chỉnh thuật toán tối ưu tập trung sang federated, hội tụ nhanh hơn khi client tương đồng."
     },
     {
      "code": "H14",
@@ -855,7 +889,8 @@
      "duration": 3680,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M1_Heterogeneous_Sources/H14_gauri-joshi_federated-learning-in-the-generative-ai-era.mp4"
+     "file": "videos/M1_Heterogeneous_Sources/H14_gauri-joshi_federated-learning-in-the-generative-ai-era.mp4",
+     "summary_vi": "Trình bày federated fine-tuning cho LLM với low-rank adaptation, phân tích tổn thất độ chính xác do không đồng nhất dữ liệu và tính toán, đề xuất multi-head LoRA thích ứng cùng one-shot merging và router cá nhân hóa."
     },
     {
      "code": "H15",
@@ -877,7 +912,8 @@
      "duration": 2775,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M1_Heterogeneous_Sources/H15_sewon-min_flexolmo-open-language-models-for-flexible.mp4"
+     "file": "videos/M1_Heterogeneous_Sources/H15_sewon-min_flexolmo-open-language-models-for-flexible.mp4",
+     "summary_vi": "Giới thiệu FlexOlmo, họ mô hình Mixture-of-Experts với các expert huấn luyện độc lập trên từng tập dữ liệu rồi hợp nhất, cho phép huấn luyện phân tán không chia sẻ dữ liệu và opt-in, opt-out khi suy luận."
     },
     {
      "code": "H16",
@@ -899,7 +935,8 @@
      "duration": 3625,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M1_Heterogeneous_Sources/H16_arya-mazumdar_on-continual-learning-with-gradient-descent.mp4"
+     "file": "videos/M1_Heterogeneous_Sources/H16_arya-mazumdar_on-continual-learning-with-gradient-descent.mp4",
+     "summary_vi": "Phân tích giới hạn của continual learning ở mạng neural một lớp ẩn huấn luyện bằng gradient descent trên XOR nhiễu Gauss, đưa ra chặn tốc độ quên theo số vòng lặp, kích thước mẫu, tác vụ và lớp ẩn."
     },
     {
      "code": "H17",
@@ -921,7 +958,8 @@
      "duration": 2835,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M1_Heterogeneous_Sources/H17_maryam-aliakbarpour_not-all-data-are-created-equal-robust-mean.mp4"
+     "file": "videos/M1_Heterogeneous_Sources/H17_maryam-aliakbarpour_not-all-data-are-created-equal-robust-mean.mp4",
+     "summary_vi": "Nghiên cứu ước lượng trung bình nhiều chiều trên batch không tin cậy, nơi một phần người dùng đối kháng còn nhóm tốt sai lệch theo tham số alpha, đề xuất thuật toán Sum-of-Squares đạt sai số minimax tối ưu."
     },
     {
      "code": "H18",
@@ -943,7 +981,8 @@
      "duration": 2846,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M1_Heterogeneous_Sources/H18_samory-kpotufe_a-complex-picture-of-multi-task-learning.mp4"
+     "file": "videos/M1_Heterogeneous_Sources/H18_samory-kpotufe_a-complex-picture-of-multi-task-learning.mp4",
+     "summary_vi": "Phân tích điều kiện cần và đủ để multi-task learning đạt tốc độ hội tụ nhanh hơn, sự phụ thuộc vào số tập dữ liệu và mẫu mỗi tập, khoảng cách giữa tốc độ oracle và tốc độ thích ứng."
     },
     {
      "code": "H19",
@@ -968,7 +1007,8 @@
      "duration": 2445,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M1_Heterogeneous_Sources/H19_zaid-harchaoui_learning-from-multiple-modalities-predicting.mp4"
+     "file": "videos/M1_Heterogeneous_Sources/H19_zaid-harchaoui_learning-from-multiple-modalities-predicting.mp4",
+     "summary_vi": "Giới thiệu mô hình zero-shot prediction, học mô hình dự đoán tốt mà không cần dữ liệu riêng cho tác vụ đích, điểm qua các thành phần then chốt như học tự giám sát và contrastive đa phương thức."
     },
     {
      "code": "H20",
@@ -990,7 +1030,8 @@
      "duration": 2880,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M1_Heterogeneous_Sources/H20_chenyu-zhang_personalized-collaborative-learning-with.mp4"
+     "file": "videos/M1_Heterogeneous_Sources/H20_chenyu-zhang_personalized-collaborative-learning-with.mp4",
+     "summary_vi": "Đề xuất phương pháp AffPCL học cộng tác cá nhân hóa, kết hợp hiệu chỉnh thiên lệch và hiệu chỉnh tầm quan trọng, giảm độ phức tạp mẫu so với học độc lập và nội suy theo mức tương đồng."
     },
     {
      "code": "H21",
@@ -1012,7 +1053,8 @@
      "duration": 2710,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M1_Heterogeneous_Sources/H21_alireza-fallah_the-statistical-fairness-accuracy-frontier.mp4"
+     "file": "videos/M1_Heterogeneous_Sources/H21_alireza-fallah_the-statistical-fairness-accuracy-frontier.mp4",
+     "summary_vi": "Phân tích biên đánh đổi fairness-accuracy trong chế độ mẫu hữu hạn, định lượng khoảng cách so với giả định biết đủ phân phối tổng thể, dẫn ra ước lượng minimax-optimal và chiến lược phân bổ mẫu tối ưu."
     },
     {
      "code": "H22",
@@ -1036,7 +1078,8 @@
      "duration": null,
      "status": "no_video",
      "fail_reason": null,
-     "file": null
+     "file": null,
+     "summary_vi": "Jane Street Estimathon: trò chơi ước lượng và suy luận nhanh do Jane Street tổ chức trong giờ nghỉ trưa. Sự kiện không có video trên lịch."
     },
     {
      "code": "H23",
@@ -1058,7 +1101,8 @@
      "duration": 3175,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M1_Heterogeneous_Sources/H23_sanmi-koyejo_are-we-measuring-the-right-thing-distribution.mp4"
+     "file": "videos/M1_Heterogeneous_Sources/H23_sanmi-koyejo_are-we-measuring-the-right-thing-distribution.mp4",
+     "summary_vi": "Giới thiệu phân loại các dạng dịch chuyển phân phối cùng can thiệp dữ liệu và thuật toán, rồi chuyển sang federated learning: khi nào model averaging an toàn và đánh đổi giữa personalization với generalization ra sao."
     },
     {
      "code": "H24",
@@ -1080,7 +1124,8 @@
      "duration": 3218,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M1_Heterogeneous_Sources/H24_aymeric-dieuleveut_tight-analyses-of-first-order-methods-with.mp4"
+     "file": "videos/M1_Heterogeneous_Sources/H24_aymeric-dieuleveut_tight-analyses-of-first-order-methods-with.mp4",
+     "summary_vi": "Trình bày phân tích lược đồ error feedback (EF, EF21) cho truyền thông nén, dựa trên hàm Lyapunov cho tốc độ hội tụ tốt nhất kèm lower bound tương ứng để so sánh EF, EF21 với compressed gradient descent."
     }
    ],
    "day_count": 5,
@@ -1155,7 +1200,8 @@
      "duration": 2580,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T01_arun-ganesh_privacy-amplification-by-sampling-in-practice.mp4"
+     "file": "videos/M2_Trust_Decentralized/T01_arun-ganesh_privacy-amplification-by-sampling-in-practice.mp4",
+     "summary_vi": "Phân tích privacy amplification by sampling trong DP-SGD khi triển khai thực tế, gồm xử lý batch kích thước cố định do JIT compilation, amplification cho noise tương quan và bảo đảm riêng tư bền vững trước side channel."
     },
     {
      "code": "T02",
@@ -1177,7 +1223,8 @@
      "duration": 2125,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T02_vitaly-feldman_privacy-amplification-by-random-allocation.mp4"
+     "file": "videos/M2_Trust_Decentralized/T02_vitaly-feldman_privacy-amplification-by-random-allocation.mp4",
+     "summary_vi": "Trình bày cách tính hiệu quả phân phối tổn thất riêng tư (PLD) của random allocation cho thuật toán DP bất kỳ; với Gaussian mechanism, cho thấy nó thay được Poisson subsampling mà không suy giảm bảo đảm."
     },
     {
      "code": "T03",
@@ -1199,7 +1246,8 @@
      "duration": 1965,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T03_maryam-aliakbarpour_heterogeneity-and-privacy-in-modern-learning.mp4"
+     "file": "videos/M2_Trust_Decentralized/T03_maryam-aliakbarpour_heterogeneity-and-privacy-in-modern-learning.mp4",
+     "summary_vi": "Khảo sát học bảo vệ riêng tư khi dị bản thuộc cấu trúc bài toán, gồm phân loại khái niệm riêng tư cho multitask learning, meta-learning và chứng minh khoảng cách; bảo đảm riêng tư cần thích ứng dị bản."
     },
     {
      "code": "T04",
@@ -1223,7 +1271,8 @@
      "duration": 1865,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T04_jalaj-upadhyay_chasing-the-constants-and-its-implication-in.mp4"
+     "file": "videos/M2_Trust_Decentralized/T04_jalaj-upadhyay_chasing-the-constants-and-its-implication-in.mp4",
+     "summary_vi": "Trình bày liên hệ giữa private continual counting và factorization norms, cùng kết quả cải thiện định lý cũ hơn ba mươi năm với upper và lower bound lệch 0,14 + o(1), đạt bởi factorization tường minh."
     },
     {
      "code": "T05",
@@ -1245,7 +1294,8 @@
      "duration": 1805,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T05_thomas-steinke_privately-estimating-black-box-statistics.mp4"
+     "file": "videos/M2_Trust_Decentralized/T05_thomas-steinke_privately-estimating-black-box-statistics.mp4",
+     "summary_vi": "Đề xuất lược đồ ước lượng differentially private cho hàm black-box tùy ý không cần chặn sensitivity, đánh đổi giữa hiệu quả thống kê và hiệu quả oracle, kèm lower bound cho thấy tính gần tối ưu."
     },
     {
      "code": "T06",
@@ -1267,7 +1317,8 @@
      "duration": 1620,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T06_jayshree-sarathy_having-confidence-in-my-confidence-intervals.mp4"
+     "file": "videos/M2_Trust_Decentralized/T06_jayshree-sarathy_having-confidence-in-my-confidence-intervals.mp4",
+     "summary_vi": "Khảo sát cách người dùng dữ liệu diễn giải nhiễu bảo vệ riêng tư, qua tài liệu về hai bộ pageview Wikipedia (rounding và differential privacy) và nghiên cứu theo tình huống, đề xuất khuyến nghị thiết kế."
     },
     {
      "code": "T07",
@@ -1289,7 +1340,8 @@
      "duration": 2125,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T07_edwige-cyffers_pairwise-network-differential-privacy.mp4"
+     "file": "videos/M2_Trust_Decentralized/T07_edwige-cyffers_pairwise-network-differential-privacy.mp4",
+     "summary_vi": "Trình bày dạng nới lỏng của differential privacy phù hợp bối cảnh tin cậy trong học phi tập trung ngang hàng, cho thấy tính phi tập trung tạo ra cơ chế privacy amplification, minh họa trên đồ thị Fediverse."
     },
     {
      "code": "T08",
@@ -1311,7 +1363,8 @@
      "duration": 3380,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T08_eugene-badgasaryan_when-unstoppable-frontier-agents-meet.mp4"
+     "file": "videos/M2_Trust_Decentralized/T08_eugene-badgasaryan_when-unstoppable-frontier-agents-meet.mp4",
+     "summary_vi": "Đề xuất để mô hình ngôn ngữ quyết định dữ liệu, hành động phù hợp ngữ cảnh nhưng thực thi bằng primitive hệ thống, và dùng hệ đa tác tử phân tán để tăng khả năng chống tấn công."
     },
     {
      "code": "T09",
@@ -1333,7 +1386,8 @@
      "duration": 2190,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T09_niloofar-mireshghallah_2026-is-the-new-2016-but-make-it-privacy-on.mp4"
+     "file": "videos/M2_Trust_Decentralized/T09_niloofar-mireshghallah_2026-is-the-new-2016-but-make-it-privacy-on.mp4",
+     "summary_vi": "Giới thiệu CIMemories, benchmark đánh giá contextual integrity của LLM với bộ nhớ bền vững, cho thấy vi phạm tới 69%. Trình bày PPMI kết hợp remote LLM với mô hình cục bộ tin cậy bằng mã hoá đồng cấu."
     },
     {
      "code": "T10",
@@ -1355,7 +1409,8 @@
      "duration": 2050,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T10_amer-sinha_vaultgemma-a-differentially-private-gemma.mp4"
+     "file": "videos/M2_Trust_Decentralized/T10_amer-sinha_vaultgemma-a-differentially-private-gemma.mp4",
+     "summary_vi": "Giới thiệu VaultGemma 1B, mô hình một tỷ tham số thuộc họ Gemma, được huấn luyện hoàn toàn với differential privacy trên cùng hỗn hợp dữ liệu như Gemma 2, và công bố công khai cho cộng đồng."
     },
     {
      "code": "T11",
@@ -1377,7 +1432,8 @@
      "duration": 1910,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T11_janardhan-kulkarni_contextual-privacy-in-the-agentic-era-virtual.mp4"
+     "file": "videos/M2_Trust_Decentralized/T11_janardhan-kulkarni_contextual-privacy-in-the-agentic-era-virtual.mp4",
+     "summary_vi": "Trình bày hai hướng: dùng reinforcement learning cấy contextual integrity vào tác tử, và dùng hệ tác tử tổng hợp thuật toán bảo vệ riêng tư mới; qua đó hướng tới quyền riêng tư thích ứng theo ngữ cảnh."
     },
     {
      "code": "T12",
@@ -1399,7 +1455,8 @@
      "duration": 1895,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T12_peter-kairouz_private-insights-into-ai-use.mp4"
+     "file": "videos/M2_Trust_Decentralized/T12_peter-kairouz_private-insights-into-ai-use.mp4",
+     "summary_vi": "Giới thiệu CLIOPATRA, tấn công quyền riêng tư nhắm vào CLIO cho thấy các heuristic không đáng tin cậy. Trình bày PPI, khung kết hợp TEE, LLM trong enclave và differential privacy để phân tích an toàn."
     },
     {
      "code": "T13",
@@ -1421,7 +1478,8 @@
      "duration": 2898,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T13_giulia-fanti_synthetic-data-as-an-enabler-for-learning.mp4"
+     "file": "videos/M2_Trust_Decentralized/T13_giulia-fanti_synthetic-data-as-an-enabler-for-learning.mp4",
+     "summary_vi": "Phân tích việc thay differentially-private federated learning bằng huấn luyện tập trung trên dữ liệu tổng hợp DP: tinh chỉnh đạt hiệu năng tương đương với chi phí liên lạc, tính toán thấp hơn nhiều bậc."
     },
     {
      "code": "T14",
@@ -1443,7 +1501,8 @@
      "duration": null,
      "status": "unavailable",
      "fail_reason": "This video is unavailable",
-     "file": null
+     "file": null,
+     "summary_vi": "Roxana Geambasu (Columbia University) trình bày cách kiến trúc differential privacy vào các tiêu chuẩn quảng cáo web trong thực tế. Video phiên này để riêng tư trên YouTube."
     },
     {
      "code": "T15",
@@ -1465,7 +1524,8 @@
      "duration": null,
      "status": "unavailable",
      "fail_reason": "Private video",
-     "file": null
+     "file": null,
+     "summary_vi": "Saeed Mahloujifar (Meta) trình bày về kiểm toán quyền riêng tư liền mạch (seamless auditing privacy). Video phiên này để riêng tư trên YouTube."
     },
     {
      "code": "T16",
@@ -1487,7 +1547,8 @@
      "duration": 2325,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T16_jonathan-ullman_the-sample-complexity-of-membership-inference.mp4"
+     "file": "videos/M2_Trust_Decentralized/T16_jonathan-ullman_the-sample-complexity-of-membership-inference.mp4",
+     "summary_vi": "Nghiên cứu độ phức tạp mẫu của tấn công membership inference: trong ước lượng trung bình Gauss, kẻ tấn công có thể cần Ω(n + n²ρ²) mẫu tham chiếu, nhiều hơn cả số mẫu huấn luyện mà thuật toán dùng."
     },
     {
      "code": "T17",
@@ -1509,7 +1570,8 @@
      "duration": 1545,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T17_lalitha-sankar_geoclip-geometry-aware-clipping-for.mp4"
+     "file": "videos/M2_Trust_Decentralized/T17_lalitha-sankar_geoclip-geometry-aware-clipping-for.mp4",
+     "summary_vi": "Đề xuất GeoClip, khung clipping và nhiễu gradient DP-SGD trong cơ sở biến đổi theo hình học phân bố, ước lượng thích nghi không tốn thêm chi phí riêng tư, kèm bảo đảm hội tụ và vượt adaptive clipping."
     },
     {
      "code": "T18",
@@ -1533,7 +1595,8 @@
      "duration": 1995,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T18_pritish-kamath_stargazing-into-ai-usage-with-differential.mp4"
+     "file": "videos/M2_Trust_Decentralized/T18_pritish-kamath_stargazing-into-ai-usage-with-differential.mp4",
+     "summary_vi": "Giới thiệu Urania, khung phân tích log sử dụng AI thỏa mãn differential privacy đầu-cuối qua nhúng vector, clustering riêng tư và chọn phân vùng; điểm qua Calliope, dùng LLM phân cụm phân cấp trực tiếp trên văn bản."
     },
     {
      "code": "T19",
@@ -1555,7 +1618,8 @@
      "duration": 2030,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T19_kunal-talwar_efficient-robust-private-aggregation-for-dp.mp4"
+     "file": "videos/M2_Trust_Decentralized/T19_kunal-talwar_efficient-robust-private-aggregation-for-dp.mp4",
+     "summary_vi": "Kunal Talwar (Apple) trình bày phương pháp tổng hợp riêng tư (private aggregation) hiệu quả và chống chịu lỗi, nền tảng cho differential privacy trong học liên kết."
     },
     {
      "code": "T20",
@@ -1577,7 +1641,8 @@
      "duration": 2074,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T20_adam-smith_distributed-models-for-private-analysis-of.mp4"
+     "file": "videos/M2_Trust_Decentralized/T20_adam-smith_distributed-models-for-private-analysis-of.mp4",
+     "summary_vi": "Trình bày mô hình phân tích mạng phân tán và riêng tư nơi nút giữ quyền kiểm soát dữ liệu, đặc biệt local node-private phù hợp mạng xã hội; cùng công thức hóa, khung thuật toán mới và cận dưới."
     },
     {
      "code": "T21",
@@ -1599,7 +1664,8 @@
      "duration": 1865,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T21_holger-roth_from-theory-to-practice-advances-in-real.mp4"
+     "file": "videos/M2_Trust_Decentralized/T21_holger-roth_from-theory-to-practice-advances-in-real.mp4",
+     "summary_vi": "Trình bày ứng dụng thực tiễn của federated learning trong dự đoán kết quả COVID-19 và các cập nhật của NVIDIA FLARE về tối ưu truyền thông, kết hợp differential privacy, homomorphic encryption và confidential computing."
     },
     {
      "code": "T22",
@@ -1621,7 +1687,8 @@
      "duration": 1285,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T22_lydia-zakynthinou_dimension-free-private-mean-estimation-for.mp4"
+     "file": "videos/M2_Trust_Decentralized/T22_lydia-zakynthinou_dimension-free-private-mean-estimation-for.mp4",
+     "summary_vi": "Giới thiệu thuật toán ước lượng trung bình đa chiều thỏa mãn differential privacy, độ phức tạp mẫu không phụ thuộc số chiều trên phân phối subgaussian dị hướng, tối ưu và cải thiện khi hiệp phương sai chưa biết."
     },
     {
      "code": "T23",
@@ -1643,7 +1710,8 @@
      "duration": 3415,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T23_wenting-zheng_wip-title-building-practical-privacy.mp4"
+     "file": "videos/M2_Trust_Decentralized/T23_wenting-zheng_wip-title-building-practical-privacy.mp4",
+     "summary_vi": "Phân tích cách đồng thiết kế hệ thống và mật mã cho suy luận bảo mật: Bolt dùng secure multiparty computation cho mô hình ngôn ngữ lớn; Rotom tự động chuyển chương trình tensor thành homomorphic encryption tối ưu."
     },
     {
      "code": "T24",
@@ -1665,7 +1733,8 @@
      "duration": 1880,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T24_ryan-lehmkuhl_towards-making-private-telemetry-as.mp4"
+     "file": "videos/M2_Trust_Decentralized/T24_ryan-lehmkuhl_towards-making-private-telemetry-as.mp4",
+     "summary_vi": "Phân tích lý do private aggregation dù đã có tiêu chuẩn IETF dự thảo và triển khai thí điểm của Apple, Google, Mozilla vẫn ít được dùng, đồng thời bàn cách khắc phục từ kinh nghiệm thiết kế."
     },
     {
      "code": "T25",
@@ -1687,7 +1756,8 @@
      "duration": 1904,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T25_yiping-ma_private-aggregation-at-scale-with.mp4"
+     "file": "videos/M2_Trust_Decentralized/T25_yiping-ma_private-aggregation-at-scale-with.mp4",
+     "summary_vi": "Đề xuất tái định hình private aggregation dựa trên tin cậy phân tán ở máy khách, cho phép tổng hợp với một máy chủ không tin cậy, và giới thiệu Flamingo cho federated learning cùng Armadillo chống client gây rối."
     },
     {
      "code": "T26",
@@ -1709,7 +1779,8 @@
      "duration": 1845,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T26_phillipp-schoppmann_secure-aggregation-with-lightweight-committees.mp4"
+     "file": "videos/M2_Trust_Decentralized/T26_phillipp-schoppmann_secure-aggregation-with-lightweight-committees.mp4",
+     "summary_vi": "Giới thiệu giao thức secure aggregation Willow và bản cải tiến WillowFold, cho phép máy chủ không tin cậy tính thống kê tổng hợp mà không thấy dữ liệu cá nhân, cùng lưu ý khi triển khai quy mô lớn."
     },
     {
      "code": "T27",
@@ -1731,7 +1802,8 @@
      "duration": 1825,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T27_tim-geoghegan_distributed-aggregation-protocol-a-standard.mp4"
+     "file": "videos/M2_Trust_Decentralized/T27_tim-geoghegan_distributed-aggregation-protocol-a-standard.mp4",
+     "summary_vi": "Giới thiệu Distributed Aggregation Protocol, chuẩn IETF dùng multi-party computation để tính thống kê tổng hợp riêng tư, cách tầng giao thức mạng tương tác với tầng mật mã, cùng ứng dụng mới và thách thức khi triển khai."
     },
     {
      "code": "T28",
@@ -1753,7 +1825,8 @@
      "duration": 1495,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T28_emma-dauterman_splitting-secrets-for-encrypted-backups.mp4"
+     "file": "videos/M2_Trust_Decentralized/T28_emma-dauterman_splitting-secrets-for-encrypted-backups.mp4",
+     "summary_vi": "Hai kiến trúc sao lưu mã hóa tránh một điểm hỏng riêng tư: SVR3 chia bí mật qua các enclave của nhiều nhà cung cấp mây; Chorus chia bí mật giữa máy khách, chỉ đẩy tính toán cho máy chủ."
     },
     {
      "code": "T29",
@@ -1775,7 +1848,8 @@
      "duration": 1770,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T29_rehan-rishi_apples-deployment-of-homomorphic-encryption.mp4"
+     "file": "videos/M2_Trust_Decentralized/T29_rehan-rishi_apples-deployment-of-homomorphic-encryption.mp4",
+     "summary_vi": "Rehan Rishi (Apple) trình bày cách Apple triển khai mã hóa đồng cấu (homomorphic encryption) ở quy mô lớn trong hệ thống thực tế."
     },
     {
      "code": "T30",
@@ -1797,7 +1871,8 @@
      "duration": 2000,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T30_antigoni_agentcrypt-advancing-privacy-and-secure.mp4"
+     "file": "videos/M2_Trust_Decentralized/T30_antigoni_agentcrypt-advancing-privacy-and-secure.mp4",
+     "summary_vi": "Giới thiệu AgentCrypt, ưu tiên riêng tư nhằm xử lý rò rỉ sau khi cấp quyền qua lời gọi công cụ, bộ nhớ và đầu ra phái sinh, với kiến trúc ba tầng và bảo đảm an ninh hình thức."
     },
     {
      "code": "T31",
@@ -1819,7 +1894,8 @@
      "duration": null,
      "status": "unavailable",
      "fail_reason": "Private video",
-     "file": null
+     "file": null,
+     "summary_vi": "Guy Rothblum (Apple) trình bày về khoa học dữ liệu có thể kiểm chứng (verifiable data science). Video phiên này để riêng tư trên YouTube."
     },
     {
      "code": "T32",
@@ -1841,7 +1917,8 @@
      "duration": 1510,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T32_albert-cheu_hardening-confidential-federated-computations.mp4"
+     "file": "videos/M2_Trust_Decentralized/T32_albert-cheu_hardening-confidential-federated-computations.mp4",
+     "summary_vi": "Nhận diện các kênh phụ trong Confidential Federated Compute mà kẻ nội bộ có thể lợi dụng để lách differential privacy, cùng cách differential privacy giảm thiểu hai kênh, một kênh đã hiện thực trong thư viện mã nguồn mở."
     },
     {
      "code": "T33",
@@ -1863,7 +1940,8 @@
      "duration": 1795,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T33_suhas-diggavi_personalized-federated-diffusion-models-and.mp4"
+     "file": "videos/M2_Trust_Decentralized/T33_suhas-diggavi_personalized-federated-diffusion-models-and.mp4",
+     "summary_vi": "Trình bày personalized federated learning với ADEPT cân bằng thông tin cục bộ và hợp tác, SPIRE cho mô hình diffusion theo hỗn hợp Gaussian. Phân tích privacy cho multi-armed bandit và regret của stochastic linear bandit không đồng nhất."
     },
     {
      "code": "T34",
@@ -1885,7 +1963,8 @@
      "duration": 1730,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T34_audra-mcmillan_local-pan-privacy-for-federated-analytics.mp4"
+     "file": "videos/M2_Trust_Decentralized/T34_audra-mcmillan_local-pan-privacy-for-federated-analytics.mp4",
+     "summary_vi": "Giới thiệu local pan-privacy cho federated analytics, giữ riêng tư khi trạng thái cục bộ bị xâm nhập không báo trước. Chứng tỏ differential privacy không tương thích với thu thập telemetry, và nêu giải pháp mật mã tiêu chuẩn."
     },
     {
      "code": "T35",
@@ -1907,7 +1986,8 @@
      "duration": 2378,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T35_ayfer-ozgur_training-generative-models-from-locally.mp4"
+     "file": "videos/M2_Trust_Decentralized/T35_ayfer-ozgur_training-generative-models-from-locally.mp4",
+     "summary_vi": "Đề xuất khung huấn luyện GAN trên dữ liệu làm riêng tư theo local differential privacy, dùng chính quy hóa entropy của optimal transport. Chứng minh generator học phân phối gốc, hội tụ thống kê nhanh, kèm thực nghiệm."
     },
     {
      "code": "T36",
@@ -1929,7 +2009,8 @@
      "duration": 2150,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T36_mahdi-haghifam_private-geometric-median.mp4"
+     "file": "videos/M2_Trust_Decentralized/T36_mahdi-haghifam_private-geometric-median.mp4",
+     "summary_vi": "Đề xuất thuật toán differential privacy cho geometric median, tránh phụ thuộc xấu nhất vào bán kính R, với sai số chỉ phụ thuộc đường kính hiệu dụng của phần lớn dữ liệu, bất chấp ngoại lai."
     },
     {
      "code": "T37",
@@ -1951,7 +2032,8 @@
      "duration": 2615,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M2_Trust_Decentralized/T37_kumar-kshitij-patel_personalized-federated-training-of-diffusion.mp4"
+     "file": "videos/M2_Trust_Decentralized/T37_kumar-kshitij-patel_personalized-federated-training-of-diffusion.mp4",
+     "summary_vi": "Đề xuất cách cá nhân hóa diffusion model trong federated learning với client non-IID, tách mô hình chung học cấu trúc thô và phần riêng tinh chỉnh chi tiết. Đạt local differential privacy và chống tấn công suy luận."
     }
    ],
    "day_count": 5,
@@ -2025,7 +2107,8 @@
      "duration": 3050,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M3_Agency_Collaborative/A01_roger-grosse_efficient-retrieval-of-influential-llm.mp4"
+     "file": "videos/M3_Agency_Collaborative/A01_roger-grosse_efficient-retrieval-of-influential-llm.mp4",
+     "summary_vi": "Trình bày cách tách gán công trạng dữ liệu thành ước lượng hiệu ứng nhân quả và truy xuất ví dụ ảnh hưởng, rồi giới thiệu phương pháp truy xuất tổng quát ghép với nhiều influence estimator như EKFAC."
     },
     {
      "code": "A02",
@@ -2047,7 +2130,8 @@
      "duration": 2890,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M3_Agency_Collaborative/A02_steven-wu_the-agentic-data-science-multiverse.mp4"
+     "file": "videos/M3_Agency_Collaborative/A02_steven-wu_the-agentic-data-science-multiverse.mp4",
+     "summary_vi": "Đề xuất khung AI analyst dựa trên LLM mô phỏng phân tích và AI auditor sàng lọc tính hợp lệ. Trên ba bộ dữ liệu, kết quả phân tán mạnh và bị điều hướng bởi persona hoặc mô hình."
     },
     {
      "code": "A03",
@@ -2069,7 +2153,8 @@
      "duration": 2780,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M3_Agency_Collaborative/A03_meena-jagadeesan_power-and-limitations-of-aggregation-in.mp4"
+     "file": "videos/M3_Agency_Collaborative/A03_meena-jagadeesan_power-and-limitations-of-aggregation-in.mp4",
+     "summary_vi": "Phân tích sức mạnh và giới hạn của tổng hợp mô hình trong compound AI system qua khung principal-agent, chỉ ra ba cơ chế mở rộng tập đầu ra và điều kiện cần, đủ. Minh họa thực nghiệm trên LLM."
     },
     {
      "code": "A04",
@@ -2091,7 +2176,8 @@
      "duration": 2855,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M3_Agency_Collaborative/A04_kirthevasan-kandasamy_incentivizing-truthful-data-sharing-in.mp4"
+     "file": "videos/M3_Agency_Collaborative/A04_kirthevasan-kandasamy_incentivizing-truthful-data-sharing-in.mp4",
+     "summary_vi": "Giới thiệu cơ chế thưởng chia sẻ dữ liệu trung thực trong collaborative machine learning và data marketplace, gồm ước lượng trung bình và kiểm định hai mẫu Cramér–von Mises. Báo cáo trung thực là Nash equilibrium, kèm thực nghiệm."
     },
     {
      "code": "A05",
@@ -2113,7 +2199,8 @@
      "duration": 2460,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M3_Agency_Collaborative/A05_nhieu-dien-gia_spotlight-talks.mp4"
+     "file": "videos/M3_Agency_Collaborative/A05_nhieu-dien-gia_spotlight-talks.mp4",
+     "summary_vi": "Gồm hai phần: cơ chế trao đổi dữ liệu công bằng không thanh toán, với Nash cân bằng dạng lattice, tối ưu Pareto; và ExpProof, FairProof dùng zero-knowledge proof bảo vệ giải thích, chứng minh công bằng giữ bí mật."
     },
     {
      "code": "A06",
@@ -2135,7 +2222,8 @@
      "duration": 2955,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M3_Agency_Collaborative/A06_jason-hartline_proper-scoring-rules-for-text-and-super.mp4"
+     "file": "videos/M3_Agency_Collaborative/A06_jason-hartline_proper-scoring-rules-for-text-and-super.mp4",
+     "summary_vi": "Rà soát kết quả cổ điển và gần đây về scoring rules, gồm hình học và tối ưu hóa, rồi tổng quát hóa sang chấm điểm văn bản bằng truy vấn LLM không cần tri thức miền cho peer grading."
     },
     {
      "code": "A07",
@@ -2157,7 +2245,8 @@
      "duration": 2680,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M3_Agency_Collaborative/A07_alireza-fallah_preference-alignment-from-choices-and.mp4"
+     "file": "videos/M3_Agency_Collaborative/A07_alireza-fallah_preference-alignment-from-choices-and.mp4",
+     "summary_vi": "Giới thiệu phương pháp khôi phục sở thích từ dữ liệu lựa chọn và thời gian phản hồi, hội tụ nhanh với Drift Diffusion Model; ứng dụng liên thời gian cho thấy thời gian phản hồi cải thiện dự đoán."
     },
     {
      "code": "A08",
@@ -2179,7 +2268,8 @@
      "duration": 2745,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M3_Agency_Collaborative/A08_andrew-ilyas_increasing-participant-agency-by.mp4"
+     "file": "videos/M3_Agency_Collaborative/A08_andrew-ilyas_increasing-participant-agency-by.mp4",
+     "summary_vi": "Khảo sát hướng nghiên cứu về tác động của dữ liệu huấn luyện tới hành vi mô hình, qua đó tăng quyền tự chủ của người tham gia; trình bày ứng dụng cho machine unlearning và data pricing."
     },
     {
      "code": "A09",
@@ -2201,7 +2291,8 @@
      "duration": 2455,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M3_Agency_Collaborative/A09_kate-donahue_one-ai-two-ai-red-ai-blue-ai-impacts-of.mp4"
+     "file": "videos/M3_Agency_Collaborative/A09_kate-donahue_one-ai-two-ai-red-ai-blue-ai-impacts-of.mp4",
+     "summary_vi": "Phân tích thị trường mô hình AI và ảnh hưởng của việc tổng hợp tới đa dạng mô hình; chỉ ra winrate khuyến khích đồng nhất hóa, rồi đề xuất cơ chế weighted winrate tăng phúc lợi người dùng."
     },
     {
      "code": "A10",
@@ -2223,7 +2314,8 @@
      "duration": 3110,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M3_Agency_Collaborative/A10_yiling-chen_peer-predictive-self-training-for-language.mp4"
+     "file": "videos/M3_Agency_Collaborative/A10_yiling-chen_peer-predictive-self-training-for-language.mp4",
+     "summary_vi": "Giới thiệu Peer-Predictive Self-Training: nhiều mô hình ngôn ngữ tự cải thiện không cần nhãn nhờ câu trả lời tổng hợp liên mô hình, dùng pointwise mutual information định trọng số cập nhật, kèm thực nghiệm suy luận toán học."
     },
     {
      "code": "A11",
@@ -2245,7 +2337,8 @@
      "duration": 2175,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M3_Agency_Collaborative/A11_shayne-longpre_scaling-data-beyond-english-multilingual.mp4"
+     "file": "videos/M3_Agency_Collaborative/A11_shayne-longpre_scaling-data-beyond-english-multilingual.mp4",
+     "summary_vi": "Trình bày scaling laws cho mục tiêu đa ngôn ngữ và cách phối trộn hàng trăm nguồn ngôn ngữ cho ngôn ngữ đích phi tiếng Anh; đánh giá nên pretrain hay finetune, kèm ma trận chuyển giao liên ngôn ngữ."
     },
     {
      "code": "A12",
@@ -2267,7 +2360,8 @@
      "duration": 2625,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M3_Agency_Collaborative/A12_ben-laufer_ai-ecosystems-structure-strategy-and.mp4"
+     "file": "videos/M3_Agency_Collaborative/A12_ben-laufer_ai-ecosystems-structure-strategy-and.mp4",
+     "summary_vi": "Phân tích hệ sinh thái AI qua mô hình trò chơi về hợp tác giữa nhà sản xuất mô hình nền tảng và chuyên gia miền, cùng truy vết lan truyền lỗi trên 1,86 triệu mô hình mã nguồn mở."
     },
     {
      "code": "A13",
@@ -2289,7 +2383,8 @@
      "duration": 3260,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M3_Agency_Collaborative/A13_chara-podimata_can-users-fix-algorithms-a-game-theoretic.mp4"
+     "file": "videos/M3_Agency_Collaborative/A13_chara-podimata_can-users-fix-algorithms-a-game-theoretic.mp4",
+     "summary_vi": "Phân tích tương tác giữa người dùng và hệ thống gợi ý khi một nhóm cố tình đẩy nội dung bị kìm hãm; nêu điều kiện đủ cho cải thiện Pareto và thuật toán tìm chiến lược tập thể."
     },
     {
      "code": "A14",
@@ -2311,7 +2406,8 @@
      "duration": 2875,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M3_Agency_Collaborative/A14_ramesh-johari_learning-preferences-with-latent-state.mp4"
+     "file": "videos/M3_Agency_Collaborative/A14_ramesh-johari_learning-preferences-with-latent-state.mp4",
+     "summary_vi": "Giải quyết bài toán học sở thích từ lựa chọn giữa các quỹ đạo bộ phận khi trạng thái nội tại chưa biết; chứng minh khả năng học được và đưa thuật toán nhất quán khôi phục sở thích."
     },
     {
      "code": "A15",
@@ -2333,7 +2429,8 @@
      "duration": 13815,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M3_Agency_Collaborative/A15_nhieu-dien-gia_spotlight-talks.mp4"
+     "file": "videos/M3_Agency_Collaborative/A15_nhieu-dien-gia_spotlight-talks.mp4",
+     "summary_vi": "Giới thiệu hai báo cáo: cơ chế tiền tệ nhân tạo xấp xỉ đạt lõi trong phân bổ hàng hóa chia sẻ động; điều kiện để phương pháp định giá dữ liệu theo điểm số đạt bảo đảm xấp xỉ."
     },
     {
      "code": "A16",
@@ -2355,7 +2452,8 @@
      "duration": 2645,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M3_Agency_Collaborative/A16_han-shao_a-theoretical-framework-for-statistical.mp4"
+     "file": "videos/M3_Agency_Collaborative/A16_han-shao_a-theoretical-framework-for-statistical.mp4",
+     "summary_vi": "Giới thiệu khung lý thuyết đánh giá mô hình sinh, vốn khó hơn học có giám sát do tính mở; thiết lập kết quả khả đánh giá đối với các độ đo thường dùng từ mẫu hữu hạn."
     },
     {
      "code": "A17",
@@ -2377,7 +2475,8 @@
      "duration": 3105,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M3_Agency_Collaborative/A17_florian-dorner_mechanisms-for-honest-data-sharing-under.mp4"
+     "file": "videos/M3_Agency_Collaborative/A17_florian-dorner_mechanisms-for-honest-data-sharing-under.mp4",
+     "summary_vi": "Phân tích bối cảnh các đối thủ cạnh tranh cùng tham gia hợp tác học máy, nơi cập nhật thiếu trung thực gây hại; đề xuất cơ chế peer prediction dựa trên thanh toán khuyến khích báo cáo trung thực."
     },
     {
      "code": "A18",
@@ -2399,7 +2498,8 @@
      "duration": 2765,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M3_Agency_Collaborative/A18_haifeng-xu_can-humans-verification-of-synthetic-data.mp4"
+     "file": "videos/M3_Agency_Collaborative/A18_haifeng-xu_can-humans-verification-of-synthetic-data.mp4",
+     "summary_vi": "Xét liệu dữ liệu tổng hợp được con người xác minh qua lượt thích và tương tác có giúp mô hình sinh tránh sụp đổ khi huấn luyện lại lặp; kiểm chứng bằng hồi quy tuyến tính, VAE và SmolLM2-135M."
     },
     {
      "code": "A19",
@@ -2421,7 +2521,8 @@
      "duration": 3565,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M3_Agency_Collaborative/A19_jon-kleinberg_complementarity-and-delegation-in-multi-agent.mp4"
+     "file": "videos/M3_Agency_Collaborative/A19_jon-kleinberg_complementarity-and-delegation-in-multi-agent.mp4",
+     "summary_vi": "Trình bày các bài toán khi nhiều tác nhân, gồm AI và con người, hợp tác nhờ năng lực và nguồn thông tin bổ trợ; tập trung vào tổng hợp quyết định và lựa chọn bàn giao, ủy quyền."
     },
     {
      "code": "A20",
@@ -2443,7 +2544,8 @@
      "duration": null,
      "status": "no_video",
      "fail_reason": null,
-     "file": null
+     "file": null,
+     "summary_vi": "Toạ đàm về hệ đa tác tử (multi-agent systems): phối hợp, xung đột và căn chỉnh giữa các tác tử AI. Phiên không có video trên lịch."
     },
     {
      "code": "A21",
@@ -2465,7 +2567,8 @@
      "duration": 2660,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M3_Agency_Collaborative/A21_mingda-qiao_platforms-for-efficient-and-incentive-aware.mp4"
+     "file": "videos/M3_Agency_Collaborative/A21_mingda-qiao_platforms-for-efficient-and-incentive-aware.mp4",
+     "summary_vi": "Đề xuất khung thiết kế thông tin cho nền tảng nắm rõ hơn quan hệ giữa các nhiệm vụ của tác nhân chiến lược; xây dựng hai họ cơ chế tín hiệu thuyết phục bảo đảm hợp tác hiệu quả."
     },
     {
      "code": "A22",
@@ -2487,7 +2590,8 @@
      "duration": 2875,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M3_Agency_Collaborative/A22_natalie-collina_emergent-alignment-via-competition.mp4"
+     "file": "videos/M3_Agency_Collaborative/A22_natalie-collina_emergent-alignment-via-competition.mp4",
+     "summary_vi": "Phân tích việc tương tác với các mô hình AI lệch chuẩn: khi tiện ích người dùng nằm trong bao lồi tiện ích các mô hình, cạnh tranh chiến lược cho kết quả sánh mô hình căn chỉnh hoàn hảo."
     },
     {
      "code": "A23",
@@ -2509,7 +2613,8 @@
      "duration": 2528,
      "status": "ok",
      "fail_reason": null,
-     "file": "videos/M3_Agency_Collaborative/A23_kunhe-yang_rethinking-ai-alignment-and-evaluation-under.mp4"
+     "file": "videos/M3_Agency_Collaborative/A23_kunhe-yang_rethinking-ai-alignment-and-evaluation-under.mp4",
+     "summary_vi": "Tiếp cận lựa chọn xã hội xét căn chỉnh, đánh giá LLM với sở thích dị biệt; nêu độ méo căn chỉnh: Nash Learning from Human Feedback tối ưu, RLHF và DPO méo lớn; bàn bảng xếp hạng đa nguyên."
     },
     {
      "code": "A24",
@@ -2531,7 +2636,8 @@
      "duration": null,
      "status": "unavailable",
      "fail_reason": "Private video",
-     "file": null
+     "file": null,
+     "summary_vi": "Vasilis Syrgkanis (Microsoft Research) trình bày căn chỉnh và đánh giá LLM qua lăng kính kinh tế lượng và suy luận nhân quả. Video phiên này để riêng tư trên YouTube."
     }
    ],
    "day_count": 5,

@@ -1,0 +1,12 @@
+{
+ "H21": "Phân tích biên đánh đổi fairness-accuracy trong chế độ mẫu hữu hạn, định lượng khoảng cách so với giả định biết đủ phân phối tổng thể, dẫn ra ước lượng minimax-optimal và chiến lược phân bổ mẫu tối ưu.",
+ "H23": "Giới thiệu phân loại các dạng dịch chuyển phân phối cùng can thiệp dữ liệu và thuật toán, rồi chuyển sang federated learning: khi nào model averaging an toàn và đánh đổi giữa personalization với generalization ra sao.",
+ "H24": "Trình bày phân tích lược đồ error feedback (EF, EF21) cho truyền thông nén, dựa trên hàm Lyapunov cho tốc độ hội tụ tốt nhất kèm lower bound tương ứng để so sánh EF, EF21 với compressed gradient descent.",
+ "T01": "Phân tích privacy amplification by sampling trong DP-SGD khi triển khai thực tế, gồm xử lý batch kích thước cố định do JIT compilation, amplification cho noise tương quan và bảo đảm riêng tư bền vững trước side channel.",
+ "T02": "Trình bày cách tính hiệu quả phân phối tổn thất riêng tư (PLD) của random allocation cho thuật toán DP bất kỳ; với Gaussian mechanism, cho thấy nó thay được Poisson subsampling mà không suy giảm bảo đảm.",
+ "T03": "Khảo sát học bảo vệ riêng tư khi dị bản thuộc cấu trúc bài toán, gồm phân loại khái niệm riêng tư cho multitask learning, meta-learning và chứng minh khoảng cách; bảo đảm riêng tư cần thích ứng dị bản.",
+ "T04": "Trình bày liên hệ giữa private continual counting và factorization norms, cùng kết quả cải thiện định lý cũ hơn ba mươi năm với upper và lower bound lệch 0,14 + o(1), đạt bởi factorization tường minh.",
+ "T05": "Đề xuất lược đồ ước lượng differentially private cho hàm black-box tùy ý không cần chặn sensitivity, đánh đổi giữa hiệu quả thống kê và hiệu quả oracle, kèm lower bound cho thấy tính gần tối ưu.",
+ "T06": "Khảo sát cách người dùng dữ liệu diễn giải nhiễu bảo vệ riêng tư, qua tài liệu về hai bộ pageview Wikipedia (rounding và differential privacy) và nghiên cứu theo tình huống, đề xuất khuyến nghị thiết kế.",
+ "T07": "Trình bày dạng nới lỏng của differential privacy phù hợp bối cảnh tin cậy trong học phi tập trung ngang hàng, cho thấy tính phi tập trung tạo ra cơ chế privacy amplification, minh họa trên đồ thị Fediverse."
+}

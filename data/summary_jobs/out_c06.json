@@ -1,0 +1,12 @@
+{
+ "T33": "Trình bày personalized federated learning với ADEPT cân bằng thông tin cục bộ và hợp tác, SPIRE cho mô hình diffusion theo hỗn hợp Gaussian. Phân tích privacy cho multi-armed bandit và regret của stochastic linear bandit không đồng nhất.",
+ "T34": "Giới thiệu local pan-privacy cho federated analytics, giữ riêng tư khi trạng thái cục bộ bị xâm nhập không báo trước. Chứng tỏ differential privacy không tương thích với thu thập telemetry, và nêu giải pháp mật mã tiêu chuẩn.",
+ "T35": "Đề xuất khung huấn luyện GAN trên dữ liệu làm riêng tư theo local differential privacy, dùng chính quy hóa entropy của optimal transport. Chứng minh generator học phân phối gốc, hội tụ thống kê nhanh, kèm thực nghiệm.",
+ "T36": "Đề xuất thuật toán differential privacy cho geometric median, tránh phụ thuộc xấu nhất vào bán kính R, với sai số chỉ phụ thuộc đường kính hiệu dụng của phần lớn dữ liệu, bất chấp ngoại lai.",
+ "T37": "Đề xuất cách cá nhân hóa diffusion model trong federated learning với client non-IID, tách mô hình chung học cấu trúc thô và phần riêng tinh chỉnh chi tiết. Đạt local differential privacy và chống tấn công suy luận.",
+ "A01": "Trình bày cách tách gán công trạng dữ liệu thành ước lượng hiệu ứng nhân quả và truy xuất ví dụ ảnh hưởng, rồi giới thiệu phương pháp truy xuất tổng quát ghép với nhiều influence estimator như EKFAC.",
+ "A02": "Đề xuất khung AI analyst dựa trên LLM mô phỏng phân tích và AI auditor sàng lọc tính hợp lệ. Trên ba bộ dữ liệu, kết quả phân tán mạnh và bị điều hướng bởi persona hoặc mô hình.",
+ "A03": "Phân tích sức mạnh và giới hạn của tổng hợp mô hình trong compound AI system qua khung principal-agent, chỉ ra ba cơ chế mở rộng tập đầu ra và điều kiện cần, đủ. Minh họa thực nghiệm trên LLM.",
+ "A04": "Giới thiệu cơ chế thưởng chia sẻ dữ liệu trung thực trong collaborative machine learning và data marketplace, gồm ước lượng trung bình và kiểm định hai mẫu Cramér–von Mises. Báo cáo trung thực là Nash equilibrium, kèm thực nghiệm.",
+ "A05": "Gồm hai phần: cơ chế trao đổi dữ liệu công bằng không thanh toán, với Nash cân bằng dạng lattice, tối ưu Pareto; và ExpProof, FairProof dùng zero-knowledge proof bảo vệ giải thích, chứng minh công bằng giữ bí mật."
+}

@@ -1,0 +1,12 @@
+{
+ "H10": "Đề xuất SIFT-Masks, phương pháp exact unlearning dựa trên model merging, kết hợp mặt nạ cục bộ và ràng buộc theo vector dấu toàn cục, giúp cải thiện đáng kể độ chính xác và giảm mạnh chi phí tính toán.",
+ "H11": "Phân tích sự đánh đổi giữa privacy, robustness và utility trong học phân tán, cho thấy thuật toán chống đối thủ và đạt local differential privacy phải chịu sai số dư cố hữu; đề xuất shared randomness và personalization.",
+ "H13": "Giới thiệu phương pháp cập nhật cục bộ cho federated optimization cùng khung proximal point phân tán giúp điều chỉnh thuật toán tối ưu tập trung sang federated, hội tụ nhanh hơn khi client tương đồng.",
+ "H14": "Trình bày federated fine-tuning cho LLM với low-rank adaptation, phân tích tổn thất độ chính xác do không đồng nhất dữ liệu và tính toán, đề xuất multi-head LoRA thích ứng cùng one-shot merging và router cá nhân hóa.",
+ "H15": "Giới thiệu FlexOlmo, họ mô hình Mixture-of-Experts với các expert huấn luyện độc lập trên từng tập dữ liệu rồi hợp nhất, cho phép huấn luyện phân tán không chia sẻ dữ liệu và opt-in, opt-out khi suy luận.",
+ "H16": "Phân tích giới hạn của continual learning ở mạng neural một lớp ẩn huấn luyện bằng gradient descent trên XOR nhiễu Gauss, đưa ra chặn tốc độ quên theo số vòng lặp, kích thước mẫu, tác vụ và lớp ẩn.",
+ "H17": "Nghiên cứu ước lượng trung bình nhiều chiều trên batch không tin cậy, nơi một phần người dùng đối kháng còn nhóm tốt sai lệch theo tham số alpha, đề xuất thuật toán Sum-of-Squares đạt sai số minimax tối ưu.",
+ "H18": "Phân tích điều kiện cần và đủ để multi-task learning đạt tốc độ hội tụ nhanh hơn, sự phụ thuộc vào số tập dữ liệu và mẫu mỗi tập, khoảng cách giữa tốc độ oracle và tốc độ thích ứng.",
+ "H19": "Giới thiệu mô hình zero-shot prediction, học mô hình dự đoán tốt mà không cần dữ liệu riêng cho tác vụ đích, điểm qua các thành phần then chốt như học tự giám sát và contrastive đa phương thức.",
+ "H20": "Đề xuất phương pháp AffPCL học cộng tác cá nhân hóa, kết hợp hiệu chỉnh thiên lệch và hiệu chỉnh tầm quan trọng, giảm độ phức tạp mẫu so với học độc lập và nội suy theo mức tương đồng."
+}

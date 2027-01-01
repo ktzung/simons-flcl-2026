@@ -1,0 +1,12 @@
+{
+ "A06": "Rà soát kết quả cổ điển và gần đây về scoring rules, gồm hình học và tối ưu hóa, rồi tổng quát hóa sang chấm điểm văn bản bằng truy vấn LLM không cần tri thức miền cho peer grading.",
+ "A07": "Giới thiệu phương pháp khôi phục sở thích từ dữ liệu lựa chọn và thời gian phản hồi, hội tụ nhanh với Drift Diffusion Model; ứng dụng liên thời gian cho thấy thời gian phản hồi cải thiện dự đoán.",
+ "A08": "Khảo sát hướng nghiên cứu về tác động của dữ liệu huấn luyện tới hành vi mô hình, qua đó tăng quyền tự chủ của người tham gia; trình bày ứng dụng cho machine unlearning và data pricing.",
+ "A09": "Phân tích thị trường mô hình AI và ảnh hưởng của việc tổng hợp tới đa dạng mô hình; chỉ ra winrate khuyến khích đồng nhất hóa, rồi đề xuất cơ chế weighted winrate tăng phúc lợi người dùng.",
+ "A10": "Giới thiệu Peer-Predictive Self-Training: nhiều mô hình ngôn ngữ tự cải thiện không cần nhãn nhờ câu trả lời tổng hợp liên mô hình, dùng pointwise mutual information định trọng số cập nhật, kèm thực nghiệm suy luận toán học.",
+ "A11": "Trình bày scaling laws cho mục tiêu đa ngôn ngữ và cách phối trộn hàng trăm nguồn ngôn ngữ cho ngôn ngữ đích phi tiếng Anh; đánh giá nên pretrain hay finetune, kèm ma trận chuyển giao liên ngôn ngữ.",
+ "A12": "Phân tích hệ sinh thái AI qua mô hình trò chơi về hợp tác giữa nhà sản xuất mô hình nền tảng và chuyên gia miền, cùng truy vết lan truyền lỗi trên 1,86 triệu mô hình mã nguồn mở.",
+ "A13": "Phân tích tương tác giữa người dùng và hệ thống gợi ý khi một nhóm cố tình đẩy nội dung bị kìm hãm; nêu điều kiện đủ cho cải thiện Pareto và thuật toán tìm chiến lược tập thể.",
+ "A14": "Giải quyết bài toán học sở thích từ lựa chọn giữa các quỹ đạo bộ phận khi trạng thái nội tại chưa biết; chứng minh khả năng học được và đưa thuật toán nhất quán khôi phục sở thích.",
+ "A15": "Giới thiệu hai báo cáo: cơ chế tiền tệ nhân tạo xấp xỉ đạt lõi trong phân bổ hàng hóa chia sẻ động; điều kiện để phương pháp định giá dữ liệu theo điểm số đạt bảo đảm xấp xỉ."
+}

@@ -1,0 +1,12 @@
+{
+ "T08": "Đề xuất để mô hình ngôn ngữ quyết định dữ liệu, hành động phù hợp ngữ cảnh nhưng thực thi bằng primitive hệ thống, và dùng hệ đa tác tử phân tán để tăng khả năng chống tấn công.",
+ "T09": "Giới thiệu CIMemories, benchmark đánh giá contextual integrity của LLM với bộ nhớ bền vững, cho thấy vi phạm tới 69%. Trình bày PPMI kết hợp remote LLM với mô hình cục bộ tin cậy bằng mã hoá đồng cấu.",
+ "T10": "Giới thiệu VaultGemma 1B, mô hình một tỷ tham số thuộc họ Gemma, được huấn luyện hoàn toàn với differential privacy trên cùng hỗn hợp dữ liệu như Gemma 2, và công bố công khai cho cộng đồng.",
+ "T11": "Trình bày hai hướng: dùng reinforcement learning cấy contextual integrity vào tác tử, và dùng hệ tác tử tổng hợp thuật toán bảo vệ riêng tư mới; qua đó hướng tới quyền riêng tư thích ứng theo ngữ cảnh.",
+ "T12": "Giới thiệu CLIOPATRA, tấn công quyền riêng tư nhắm vào CLIO cho thấy các heuristic không đáng tin cậy. Trình bày PPI, khung kết hợp TEE, LLM trong enclave và differential privacy để phân tích an toàn.",
+ "T13": "Phân tích việc thay differentially-private federated learning bằng huấn luyện tập trung trên dữ liệu tổng hợp DP: tinh chỉnh đạt hiệu năng tương đương với chi phí liên lạc, tính toán thấp hơn nhiều bậc.",
+ "T16": "Nghiên cứu độ phức tạp mẫu của tấn công membership inference: trong ước lượng trung bình Gauss, kẻ tấn công có thể cần Ω(n + n²ρ²) mẫu tham chiếu, nhiều hơn cả số mẫu huấn luyện mà thuật toán dùng.",
+ "T17": "Đề xuất GeoClip, khung clipping và nhiễu gradient DP-SGD trong cơ sở biến đổi theo hình học phân bố, ước lượng thích nghi không tốn thêm chi phí riêng tư, kèm bảo đảm hội tụ và vượt adaptive clipping.",
+ "T18": "Giới thiệu Urania, khung phân tích log sử dụng AI thỏa mãn differential privacy đầu-cuối qua nhúng vector, clustering riêng tư và chọn phân vùng; điểm qua Calliope, dùng LLM phân cụm phân cấp trực tiếp trên văn bản.",
+ "T20": "Trình bày mô hình phân tích mạng phân tán và riêng tư nơi nút giữ quyền kiểm soát dữ liệu, đặc biệt local node-private phù hợp mạng xã hội; cùng công thức hóa, khung thuật toán mới và cận dưới."
+}

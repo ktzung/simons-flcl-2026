@@ -1,0 +1,12 @@
+{
+ "T21": "Trình bày ứng dụng thực tiễn của federated learning trong dự đoán kết quả COVID-19 và các cập nhật của NVIDIA FLARE về tối ưu truyền thông, kết hợp differential privacy, homomorphic encryption và confidential computing.",
+ "T22": "Giới thiệu thuật toán ước lượng trung bình đa chiều thỏa mãn differential privacy, độ phức tạp mẫu không phụ thuộc số chiều trên phân phối subgaussian dị hướng, tối ưu và cải thiện khi hiệp phương sai chưa biết.",
+ "T23": "Phân tích cách đồng thiết kế hệ thống và mật mã cho suy luận bảo mật: Bolt dùng secure multiparty computation cho mô hình ngôn ngữ lớn; Rotom tự động chuyển chương trình tensor thành homomorphic encryption tối ưu.",
+ "T24": "Phân tích lý do private aggregation dù đã có tiêu chuẩn IETF dự thảo và triển khai thí điểm của Apple, Google, Mozilla vẫn ít được dùng, đồng thời bàn cách khắc phục từ kinh nghiệm thiết kế.",
+ "T25": "Đề xuất tái định hình private aggregation dựa trên tin cậy phân tán ở máy khách, cho phép tổng hợp với một máy chủ không tin cậy, và giới thiệu Flamingo cho federated learning cùng Armadillo chống client gây rối.",
+ "T26": "Giới thiệu giao thức secure aggregation Willow và bản cải tiến WillowFold, cho phép máy chủ không tin cậy tính thống kê tổng hợp mà không thấy dữ liệu cá nhân, cùng lưu ý khi triển khai quy mô lớn.",
+ "T27": "Giới thiệu Distributed Aggregation Protocol, chuẩn IETF dùng multi-party computation để tính thống kê tổng hợp riêng tư, cách tầng giao thức mạng tương tác với tầng mật mã, cùng ứng dụng mới và thách thức khi triển khai.",
+ "T28": "Hai kiến trúc sao lưu mã hóa tránh một điểm hỏng riêng tư: SVR3 chia bí mật qua các enclave của nhiều nhà cung cấp mây; Chorus chia bí mật giữa máy khách, chỉ đẩy tính toán cho máy chủ.",
+ "T30": "Giới thiệu AgentCrypt, ưu tiên riêng tư nhằm xử lý rò rỉ sau khi cấp quyền qua lời gọi công cụ, bộ nhớ và đầu ra phái sinh, với kiến trúc ba tầng và bảo đảm an ninh hình thức.",
+ "T32": "Nhận diện các kênh phụ trong Confidential Federated Compute mà kẻ nội bộ có thể lợi dụng để lách differential privacy, cùng cách differential privacy giảm thiểu hai kênh, một kênh đã hiện thực trong thư viện mã nguồn mở."
+}
