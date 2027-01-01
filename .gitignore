@@ -1,0 +1,4 @@
+videos/
+qa_shots/
+__pycache__/
+*.tmp*
